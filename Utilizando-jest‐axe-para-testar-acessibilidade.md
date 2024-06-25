@@ -41,7 +41,6 @@ describe('AppComponent', () => {
 
   // Testando acessibilidade
   it('should not have a11y violations', async () => {
-    fixture.detectChanges();
     const results = await axe(fixture.nativeElement);
     expect(results).toHaveNoViolations();
   });
