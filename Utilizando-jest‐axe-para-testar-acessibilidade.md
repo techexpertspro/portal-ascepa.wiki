@@ -1,4 +1,5 @@
 O [jest-axe](https://www.npmjs.com/package/jest-axe) é uma biblioteca que extende as funcionalidades do framework de testes **Jest**.
+Com ele é possível criar testes em seu componente, garantindo que ele não possua violações de acessibilidade.
 
 ## ⚠️✋ Atenção: Ela não garante que o que foi construído é acessível
 A equipe de acessibilidade do GDS descobriu que apenas [cerca de 30% dos problemas são encontrados por testes automatizados](https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage).
