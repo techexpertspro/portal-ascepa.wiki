@@ -2,7 +2,7 @@
 Você deseja usar [jest](https://jestjs.io/) para escrever testes que afirmem várias coisas sobre o estado de um DOM. Como parte desse objetivo, você deseja evitar todos os padrões repetitivos que surgem ao fazer isso. Verificando os atributos de um elemento, seu conteúdo de texto, suas classes CSS, você escolhe.
 
 # Esta solução
-A biblioteca `@testing-library/jest-dom` fornece um conjunto de correspondentes de brincadeira personalizados que você pode usar para estender a brincadeira. Isso tornará seus testes mais declarativos, fáceis de ler e de manter.
+A biblioteca `@testing-library/jest-dom` fornece um conjunto de correspondentes de customs joken que você pode usar para estender a brincadeira. Isso tornará seus testes mais declarativos, fáceis de ler e de manter.
 
 Segue a documentação do [jest-dom](https://github.com/testing-library/jest-dom) para consultar como testar os componentes e outros tipos.
 
