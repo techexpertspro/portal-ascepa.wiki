@@ -277,9 +277,9 @@ Aqui está um exemplo de como utilizar as classes utilitárias em uma div.
   Texto simples tamanho  0.875rem
 </span>
 
-<small class="body-p">
+<span class="body-p">
   Texto pequeno tamanho 0.75rem
-<small>
+<span>
 ```
 
 ### Exemplo de Uso das Variáveis em um arquivo .scss:
@@ -300,3 +300,13 @@ button {
 
 ### Exemplo de Uso de um mixin no meu arquivo **`.component.scss`**:
 
+```scss
+// app.component.scss
+
+@import '../styles.scss';
+
+// Caso você queira que seu botão ou sua classe tenha a configuração padrão do mixin de botão primário
+button {
+  @include button-primary-style;
+}
+```
