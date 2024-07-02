@@ -31,3 +31,52 @@ $color-button-secondary-bg: transparent;
 $color-button-secondary-border: #666a7b;
 $color-button-secondary-text: #000000;
 ```
+
+### Configurações de Fontes
+
+```scss
+$font-size-h1: 2rem;
+$font-size-h2: 1.5rem;
+$font-size-h3: 1.25rem;
+$font-size-body-l: 1rem;
+$font-size-body-m: 0.875rem;
+$font-size-body-p: 0.75rem;
+```
+
+### Tamanhos de Fonte
+
+```scss
+$font-size-h1: 2rem;
+$font-size-h2: 1.5rem;
+$font-size-h3: 1.25rem;
+$font-size-body-l: 1rem;
+$font-size-body-m: 0.875rem;
+$font-size-body-p: 0.75rem;
+```
+
+### Outros Estilos
+
+```scss
+$border-radius: 4px;
+$button-padding: 8px 16px;
+```
+
+### Configurações para Mobile
+
+```scss
+$mobile-grid-columns: 4;
+$mobile-margin-left-right: 16px;
+$mobile-margin-top: 12px;
+$mobile-margin-bottom: 32px;
+$mobile-column-gap: 16px;
+```
+
+### Configurações para Desktop
+
+```scss
+$desktop-grid-columns: 12;
+$desktop-margin-left-right: 120px;
+$desktop-margin-top: 12px;
+$desktop-margin-bottom: 32px;
+$desktop-column-gap: 16px;
+```
