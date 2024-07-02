@@ -214,21 +214,25 @@ Os mixins são utilizados para aplicar estilos complexos de forma consistente em
 
 ```scss
 // <h1>Headline 1</h1>
+
 h1 {
   @include headline-1-style;
 }
 
 // <h2>Headline 2</h2>
+
 h2 {
   @include headline-2-style;
 }
 
 // <h3>Headline 3</h3>
+
 h3 {
   @include headline-3-style;
 }
 
 // Classes para textos (<p>, <span>, etc).
+
 .body-l {
   @include body-l-style;
 }
