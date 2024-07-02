@@ -297,3 +297,6 @@ button {
   border: none;
 }
 ```
+
+### Exemplo de Uso de um mixin no meu arquivo **`.component.scss`**:
+
