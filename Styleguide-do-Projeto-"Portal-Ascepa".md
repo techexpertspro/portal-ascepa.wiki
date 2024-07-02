@@ -213,7 +213,8 @@ Os mixins no arquivo **`_mixins.scss`** são utilizados para aplicar estilos com
 
 ```
 
-### Tags e classes default que estão no arquivo **`_globals.scss`** (De acordo com o figma do projeto):
+### Tags e classes default
+Configurações que estão no arquivo **`_globals.scss`** (De acordo com o figma do projeto):
 
 ```scss
 // <h1>Headline 1</h1>
