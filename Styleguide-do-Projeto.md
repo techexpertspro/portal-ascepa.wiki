@@ -249,6 +249,28 @@ Aqui está um exemplo de como utilizar as classes utilitárias em uma div.
 </div>
 ```
 
+### Exemplo de Uso de Títulos
+```html
+
+<h1>Headline 1</h1>
+
+<h2>Headline 2</h2>
+
+<h3>Headline 3</h3>
+
+<p class="body-l">
+  Texto padrão tamanho 1rem
+</p>
+
+<span class="body-m">
+  Texto simples tamanho  0.875rem
+</span>
+
+<small class="body-p">
+  Texto pequeno tamanho 0.75rem
+<small>
+```
+
 ### Exemplo de Uso das Variáveis em um arquivo .scss:
 
 ```scss
