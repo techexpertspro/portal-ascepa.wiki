@@ -207,6 +207,37 @@ Os mixins são utilizados para aplicar estilos complexos de forma consistente em
 
 ```
 
+### Tags e classes default (De acordo com o figma do projeto):
+
+```scss
+// <h1>Headline 1</h1>
+h1 {
+  @include headline-1-style;
+}
+
+// <h2>Headline 2</h2>
+h2 {
+  @include headline-2-style;
+}
+
+// <h3>Headline 3</h3>
+h3 {
+  @include headline-3-style;
+}
+
+// Classes para textos (<p>, <span>, etc).
+.body-l {
+  @include body-l-style;
+}
+
+.body-m {
+  @include body-m-style;
+}
+
+.body-p {
+  @include body-p-style;
+}
+```
 
 ## Exemplos de Uso
 ### Exemplo de Uso das Classes Utilitárias em uma **div**
@@ -233,3 +264,4 @@ button {
   border: none;
 }
 ```
+
