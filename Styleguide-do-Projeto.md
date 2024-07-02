@@ -4,6 +4,9 @@
 
 Este Styleguide documenta os tokens de estilo e as classes utilitárias que devem ser usadas no projeto. Ele foi criado para garantir consistência visual e facilidade de manutenção do código CSS.
 
+O styleguide abaixo é baseado no Figma do Projeto:
+[Figma - Portal Ascepa](https://www.figma.com/design/3qawe9F2BwNxmGG87aWBzn/Portal-Ascepa?node-id=2097-38&t=VkZuV5miAPKfBpEM-0)
+
 ## Sumário
 
 1. [Variáveis](#variáveis)
