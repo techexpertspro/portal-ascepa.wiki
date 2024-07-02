@@ -128,21 +128,18 @@ Os mixins são utilizados para aplicar estilos complexos de forma consistente em
 ### Estilos de Títulos
 
 ```scss
-// h1 tamanho 2rem, cores de acordo com o projeto
 @mixin headline-1-style {
   font-weight: $font-weight-bold;
   font-size: $font-size-h1;
   color: $color-primary;
 }
 
-// h2 tamanho 1.5rem, cores de acordo com o projeto
 @mixin headline-2-style {
   font-weight: $font-weight-bold;
   font-size: $font-size-h2;
   color: $color-primary;
 }
 
-// h3 tamanho 1.25rem, cores de acordo com o projeto
 @mixin headline-3-style {
   font-weight: $font-weight-bold;
   font-size: $font-size-h3;
