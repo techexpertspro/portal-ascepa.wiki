@@ -8,7 +8,8 @@ Este Styleguide documenta os tokens de estilo e as classes utilitárias que deve
 
 1. [Variáveis](#variáveis)
 2. [Utilitários](#utilitários)
-3. [Exemplos de Uso](#exemplos-de-uso)
+3. [Mixins](#mixins)
+4. [Exemplos de Uso](#exemplos-de-uso)
 
 ## Variáveis
 
