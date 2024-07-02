@@ -80,3 +80,43 @@ $desktop-margin-top: 12px;
 $desktop-margin-bottom: 32px;
 $desktop-column-gap: 16px;
 ```
+
+## Utilitários
+O arquivo _utilities.scss define classes utilitárias para margens e preenchimentos (padding), seguindo um estilo similar ao do Bootstrap.
+
+### Classes de Margem (margin)
+
+```scss
+.m = margin
+.mt = margin-top
+.mb = margin-bottom
+.mr = margin-right
+.ml = margin-left
+.mx = margin-right e margin-left
+.my = margin-top e margin-bottom
+```
+
+### Exemplo de Classes Geradas
+Para margens e preenchimentos, classes são geradas para valores em **rem** e **px**.
+
+```scss
+// Margens em rem
+.m-1rem { margin: 1rem !important; }
+.mt-1rem { margin-top: 1rem !important; }
+// ... até .m-120rem
+
+// Preenchimentos em px
+.p-1px { padding: 1px !important; }
+.pt-1px { padding-top: 1px !important; }
+// ... até .p-120px
+```
+
+## Exemplos de Uso
+### Exemplo de Uso em uma **div**
+Aqui está um exemplo de como utilizar as classes utilitárias em uma div.
+
+```html
+<div class="m-2rem p-4px">
+  Este é um exemplo de div com margem de 2rem e preenchimento de 4px.
+</div>
+```
