@@ -110,23 +110,39 @@ O arquivo _utilities.scss define classes utilitárias para margens e preenchimen
 Para margens e preenchimentos, classes são geradas para valores em **rem** e **px**.
 
 ```scss
-// Margens em rem
+// Margins em rem
 .m-1rem { margin: 1rem !important; }
 .mt-1rem { margin-top: 1rem !important; }
 // ... até .m-120rem
 
-// Preenchimentos em px
+// Paddings em px
 .p-1px { padding: 1px !important; }
 .pt-1px { padding-top: 1px !important; }
 // ... até .p-120px
 ```
 
 ## Exemplos de Uso
-### Exemplo de Uso das classes utilitárias em uma **div**
+### Exemplo de Uso das Classes Utilitárias em uma **div**
 Aqui está um exemplo de como utilizar as classes utilitárias em uma div.
 
 ```html
 <div class="m-2rem p-4px">
-  Este é um exemplo de div com margem de 2rem e preenchimento de 4px.
+  Este é um exemplo de div com margin de 2rem e padding de 4px.
 </div>
+```
+
+### Exemplo de Uso das Variáveis em um arquivo .scss:
+
+```scss
+button {
+  background-color: $color-button-primary-bg; // Cor #f5ce3c
+  color: $color-button-primary-text; //Cor  #000000
+  border-radius: $border-radius; // Border Radius de 4px
+  padding: $button-padding; // padding top/bottom 8px left/right 16px
+  font-size: $font-size-body-l; // tamanho da fonte 1rem
+  font-weight: $font-weight-bold; // fonte bold
+  cursor: pointer; 
+  line-height: 1.5rem;
+  border: none;
+}
 ```
