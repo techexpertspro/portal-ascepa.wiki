@@ -95,6 +95,16 @@ O arquivo _utilities.scss define classes utilitárias para margens e preenchimen
 .mx = margin-right e margin-left
 .my = margin-top e margin-bottom
 ```
+### Classes de Preenchimento (padding)
+```scss
+.p = padding
+.pt = padding-top
+.pb = padding-bottom
+.pr = padding-right
+.pl = padding-left
+.px = padding-right e padding-left
+.py = padding-top e padding-bottom
+```
 
 ### Exemplo de Classes Geradas
 Para margens e preenchimentos, classes são geradas para valores em **rem** e **px**.
@@ -112,7 +122,7 @@ Para margens e preenchimentos, classes são geradas para valores em **rem** e **
 ```
 
 ## Exemplos de Uso
-### Exemplo de Uso em uma **div**
+### Exemplo de Uso das classes utilitárias em uma **div**
 Aqui está um exemplo de como utilizar as classes utilitárias em uma div.
 
 ```html
