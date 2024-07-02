@@ -112,11 +112,13 @@ Para margens e preenchimentos, classes são geradas para valores em **rem** e **
 
 ```scss
 // Margins em rem
+
 .m-1rem { margin: 1rem !important; }
 .mt-1rem { margin-top: 1rem !important; }
 // ... até .m-120rem
 
 // Paddings em px
+
 .p-1px { padding: 1px !important; }
 .pt-1px { padding-top: 1px !important; }
 // ... até .p-120px
@@ -150,6 +152,7 @@ Os mixins são utilizados para aplicar estilos complexos de forma consistente em
 ### Estilos de Texto Simples
 ```scss
 // Tamanho 1rem, cores de acordo com o projeto
+
 @mixin body-l-style {
   font-weight: $font-weight-regular;
   font-size: $font-size-body-l;
@@ -164,6 +167,7 @@ Os mixins são utilizados para aplicar estilos complexos de forma consistente em
 }
 
 // Tamanho 0.75rem, cores de acordo com o projeto
+
 @mixin body-p-style {
   font-weight: $font-weight-regular;
   font-size: $font-size-body-p;
@@ -174,6 +178,7 @@ Os mixins são utilizados para aplicar estilos complexos de forma consistente em
 ### Estilos de Botões
 ```scss
 // Botão Primário, de acordo com o projeto
+
 @mixin button-primary-style {
   background-color: $color-button-primary-bg;
   color: $color-button-primary-text;
@@ -191,6 +196,7 @@ Os mixins são utilizados para aplicar estilos complexos de forma consistente em
 }
 
 // Botão Secunndário, de acordo com o projeto
+
 @mixin button-secondary-style {
   background-color: $color-button-secondary-bg;
   color: $color-button-secondary-text;
