@@ -173,6 +173,40 @@ Os mixins são utilizados para aplicar estilos complexos de forma consistente em
 }
 ```
 
+### Estilos de Botões
+```scss
+// Botão Primário, de acordo com o projeto
+@mixin button-primary-style {
+  background-color: $color-button-primary-bg;
+  color: $color-button-primary-text;
+  border-radius: $border-radius;
+  padding: $button-padding;
+  border: none;
+  font-size: $font-size-body-l;
+  font-weight: $font-weight-bold;
+  cursor: pointer;
+  line-height: 1.5rem;
+
+  &:hover {
+    background-color: darken($color-button-primary-bg, 10%);
+  }
+}
+
+// Botão Secunndário, de acordo com o projeto
+@mixin button-secondary-style {
+  background-color: $color-button-secondary-bg;
+  color: $color-button-secondary-text;
+  border-radius: $border-radius;
+  padding: $button-padding;
+  border: 1px solid $color-button-secondary-border;
+  font-size: $font-size-body-l;
+  cursor: pointer;
+  line-height: 1.5rem;
+}
+
+```
+
+
 ## Exemplos de Uso
 ### Exemplo de Uso das Classes Utilitárias em uma **div**
 Aqui está um exemplo de como utilizar as classes utilitárias em uma div.
