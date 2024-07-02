@@ -121,6 +121,58 @@ Para margens e preenchimentos, classes são geradas para valores em **rem** e **
 // ... até .p-120px
 ```
 
+## Mixins
+Os mixins são utilizados para aplicar estilos complexos de forma consistente em diferentes componentes. Abaixo estão os mixins disponíveis no projeto:
+
+### Estilos de Títulos
+
+```scss
+// h1 tamanho 2rem, cores de acordo com o projeto
+@mixin headline-1-style {
+  font-weight: $font-weight-bold;
+  font-size: $font-size-h1;
+  color: $color-primary;
+}
+
+// h2 tamanho 1.5rem, cores de acordo com o projeto
+@mixin headline-2-style {
+  font-weight: $font-weight-bold;
+  font-size: $font-size-h2;
+  color: $color-primary;
+}
+
+// h3 tamanho 1.25rem, cores de acordo com o projeto
+@mixin headline-3-style {
+  font-weight: $font-weight-bold;
+  font-size: $font-size-h3;
+  color: $color-primary;
+}
+```
+
+### Estilos de Texto Simples
+```scss
+// Tamanho 1rem, cores de acordo com o projeto
+@mixin body-l-style {
+  font-weight: $font-weight-regular;
+  font-size: $font-size-body-l;
+  color: $color-secondary;
+}
+
+// Tamanho 0.875rem, cores de acordo com o projeto
+@mixin body-m-style {
+  font-weight: $font-weight-regular;
+  font-size: $font-size-body-m;
+  color: $color-secondary;
+}
+
+// Tamanho 0.75rem, cores de acordo com o projeto
+@mixin body-p-style {
+  font-weight: $font-weight-regular;
+  font-size: $font-size-body-p;
+  color: $color-secondary;
+}
+```
+
 ## Exemplos de Uso
 ### Exemplo de Uso das Classes Utilitárias em uma **div**
 Aqui está um exemplo de como utilizar as classes utilitárias em uma div.
