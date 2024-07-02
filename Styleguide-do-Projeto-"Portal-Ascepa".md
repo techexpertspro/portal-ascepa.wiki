@@ -16,7 +16,7 @@ O styleguide abaixo é baseado no Figma do Projeto:
 
 ## Variáveis
 
-O arquivo `_variables.scss` contém tokens que serão utilizados no projeto. Para garantir consistência, utilize esses tokens ao escrever seu CSS.
+O arquivo **`_variables.scss`** contém tokens que serão utilizados no projeto. Para garantir consistência, utilize esses tokens ao escrever seu CSS.
 
 ### Fonte
 
@@ -86,7 +86,7 @@ $desktop-column-gap: 16px;
 ```
 
 ## Utilitários
-O arquivo _utilities.scss define classes utilitárias para margens e preenchimentos (padding), seguindo um estilo similar ao do Bootstrap.
+O arquivo **`_utilities.scss`** define classes utilitárias para margens e preenchimentos (padding), seguindo um estilo similar ao do Bootstrap.
 
 ### Classes de Margem (margin)
 
@@ -128,7 +128,7 @@ Para margens e preenchimentos, classes são geradas para valores em **rem** e **
 ```
 
 ## Mixins
-Os mixins são utilizados para aplicar estilos complexos de forma consistente em diferentes componentes. Abaixo estão os mixins disponíveis no projeto:
+Os mixins no arquivo **`_mixins.scss`** são utilizados para aplicar estilos complexos de forma consistente em diferentes componentes. Abaixo estão os mixins disponíveis no projeto:
 
 ### Estilos de Títulos
 
@@ -213,7 +213,7 @@ Os mixins são utilizados para aplicar estilos complexos de forma consistente em
 
 ```
 
-### Tags e classes default (De acordo com o figma do projeto):
+### Tags e classes default que estão no arquivo **`_globals.scss`** (De acordo com o figma do projeto):
 
 ```scss
 // <h1>Headline 1</h1>
@@ -296,4 +296,3 @@ button {
   border: none;
 }
 ```
-
