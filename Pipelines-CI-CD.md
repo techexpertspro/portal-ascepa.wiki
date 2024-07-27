@@ -1,5 +1,15 @@
 ## O que é CI/CD
 
+O propósito da abordagem de CI/CD, sigla em inglês para integração e entrega/implantação contínuas, é otimizar e acelerar o ciclo de vida de desenvolvimento de software.
+
+CI/CD (Continuous Integration/Continuous Deployment) é uma prática de desenvolvimento de software, que visa automatizar e melhorar a integração e implementação de código, em um ambiente que pode ou não haver muitos programadores trabalhando na mesma base de código, melhorando a qualidade, velocidade, e a eficiência no processo de desenvolvimento de software.
+
+### O que é CI
+
+Integração continua (CI - Continuous Integration) 
+
+### O que é CD
+
 ## O que é Github Actions
 
 ## Quais benefícios ele proporciona para o projeto
@@ -7,3 +17,4 @@
 ## Como ele está configurado no projeto
 
 ## Links e referências
+(O que é CI/CD?)[https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd]
