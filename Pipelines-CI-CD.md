@@ -24,6 +24,7 @@ Pontos que melhoram no desenvolvimento de software
 * Rastreamento e Monitoramento
 
 ## O que é Github Actions
+É uma plataforma de integração continua (CI/CD) dentro de repositórios do GitHub que permite automatizar sua compilação, testes e pipeline de produção. Possibilitando criar fluxos de trabalho que podem testar cada pull request no seu repositório ou implantar pull requests mesclados diretamente em produção, diversas configurações para melhorar seu processo de CI/CD.
 
 ## Quais benefícios ele proporciona para o projeto
 
@@ -33,3 +34,4 @@ Pontos que melhoram no desenvolvimento de software
 * [RedHat - O que é CI/CD?](https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd)
 * [Hugo Habbema - Desvendando CI/CD](https://medium.com/@habbema/desvendando-ci-cd-b56f515ddd20)
 * [DIO Community - O que é e para que serve o CI/CD GIT?](https://www.dio.me/articles/o-que-e-e-para-que-serve-o-cicd-git)
+* [GitHub - Entendendo o GitHub Actions](https://docs.github.com/pt/actions/learn-github-actions/understanding-github-actions)
