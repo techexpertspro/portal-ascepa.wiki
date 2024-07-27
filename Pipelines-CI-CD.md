@@ -4,11 +4,24 @@ O propósito da abordagem de CI/CD, sigla em inglês para integração e entrega
 
 CI/CD (Continuous Integration/Continuous Deployment) é uma prática de desenvolvimento de software, que visa automatizar e melhorar a integração e implementação de código, em um ambiente que pode ou não haver muitos programadores trabalhando na mesma base de código, melhorando a qualidade, velocidade, e a eficiência no processo de desenvolvimento de software.
 
-### O que é CI
+* ### O que é CI
+Integração continua (CI - Continuous Integration) é o processo onde por meio de automação em um projeto 
 
-Integração continua (CI - Continuous Integration) 
+* ### O que é CD
+Implementação continua (CI - Continuous Deployment) 
 
-### O que é CD
+Pontos que melhoram no desenvolvimento de software
+* Automatização de Processos (testes e deploy)
+* Revisão de Código
+* Entrega Rápida
+* Detecção Adiantada de Problemas
+* Melhoria da Colaboração
+* Maior Confiança do Cliente
+* Redução de Riscos
+* Melhoria da Visibilidade no Processo de Implantação
+* Implantação Controlada
+* Ambientes Reprodutíveis
+* Rastreamento e Monitoramento
 
 ## O que é Github Actions
 
