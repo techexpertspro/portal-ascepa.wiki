@@ -17,4 +17,4 @@ Integração continua (CI - Continuous Integration)
 ## Como ele está configurado no projeto
 
 ## Links e referências
-(O que é CI/CD?)[https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd]
+[O que é CI/CD?](https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd)
