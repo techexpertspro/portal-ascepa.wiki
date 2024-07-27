@@ -17,6 +17,6 @@ Integração continua (CI - Continuous Integration)
 ## Como ele está configurado no projeto
 
 ## Links e referências
-[RedHat - O que é CI/CD?](https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd)
-[Hugo Habbema - Desvendando CI/CD](https://medium.com/@habbema/desvendando-ci-cd-b56f515ddd20)
-[DIO Community - O que é e para que serve o CI/CD GIT?](https://www.dio.me/articles/o-que-e-e-para-que-serve-o-cicd-git)
+*[RedHat - O que é CI/CD?](https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd)
+*[Hugo Habbema - Desvendando CI/CD](https://medium.com/@habbema/desvendando-ci-cd-b56f515ddd20)
+*[DIO Community - O que é e para que serve o CI/CD GIT?](https://www.dio.me/articles/o-que-e-e-para-que-serve-o-cicd-git)
