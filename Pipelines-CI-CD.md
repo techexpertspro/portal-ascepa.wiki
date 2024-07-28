@@ -10,7 +10,10 @@ Integração continua (CI - Continuous Integration) é o processo de unificar o 
 * ### O que é CD: 
 Implementação continua (CI - Continuous Deployment) é o processo de automação, onde garante que o código sempre esteja pronto para deploy(implantação) em um ambiente de homologação ou produção de forma automática, o mesmo assim que algum novo código é integrado pode executar processos de teste, e verificação no código, e quando todos os processos passam automaticamente é efetuado o deploy no ambiente configurado, tornando o processo de entrega de novas funcionalidades ou correções de bugs mais rápidas e repetitiva, garantindo que o código passe por uma esteira de verificações antes de ir para o ambiente de homologação ou produção.
 
-Pontos que melhoram no desenvolvimento de software
+## O que é Github Actions
+É uma plataforma de integração continua (CI/CD) dentro de repositórios do GitHub que permite automatizar sua compilação, testes e pipeline de produção. Possibilitando criar fluxos de trabalho que podem testar cada pull request no seu repositório ou implantar pull requests mesclados diretamente em produção, diversas configurações para melhorar seu processo de CI/CD.
+
+## Quais benefícios ele proporciona para o projeto
 * Automatização de Processos (testes e deploy)
 * Revisão de Código
 * Entrega Rápida
@@ -22,11 +25,6 @@ Pontos que melhoram no desenvolvimento de software
 * Implantação Controlada
 * Ambientes Reprodutíveis
 * Rastreamento e Monitoramento
-
-## O que é Github Actions
-É uma plataforma de integração continua (CI/CD) dentro de repositórios do GitHub que permite automatizar sua compilação, testes e pipeline de produção. Possibilitando criar fluxos de trabalho que podem testar cada pull request no seu repositório ou implantar pull requests mesclados diretamente em produção, diversas configurações para melhorar seu processo de CI/CD.
-
-## Quais benefícios ele proporciona para o projeto
 
 ## Como ele está configurado no projeto
 
