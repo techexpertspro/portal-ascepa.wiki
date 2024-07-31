@@ -44,14 +44,30 @@ npx nx e2e e2e --watch
 ![image](https://github.com/FelipeDuarteLuna/painel-administrativo/assets/29357935/511bce50-bc07-4360-8a88-018c8ad07d26)
 
 ---
-#### Executando Testes e2e pela ferramenta CYPRESS localmente sem interface:
+### Executando Testes e2e pela ferramenta CYPRESS localmente sem interface:
+
+**Natureza do Teste:**
+1. Teste de Ponta a Ponta (E2E):
+
+* Simulação Real: Embora não mostre a interface diretamente no código, o Cypress está automatizando uma interação real de usuário, visitando uma URL e verificando o conteúdo do site.
+* Integração: Testa a aplicação como um todo, verificando se a interface do usuário, o servidor, e o banco de dados (se houver) estão funcionando corretamente juntos.
+
+2. Por que não há Interface no Código?:
+
+O Cypress usa uma API de comandos (cy.visit(), cy.get(), etc.) para interagir com a interface web de forma automatizada. A interface é visualizada no navegador quando o teste é executado, mas não é visível diretamente no código.
 
 ###### Comando para execução no console
 ```
 nx run e2e:e2e
 ```
 
-![image](https://github.com/FelipeDuarteLuna/painel-administrativo/assets/29357935/504f4c70-4110-4e89-aa97-a22b4c44fc0e)
+![Portal_Ascepa_Cypress_Teste_E2E_Fdl](https://github.com/user-attachments/assets/b1472a48-6b9a-41a9-b0f5-0baec7cde7cf)
+
+
+![image](https://github.com/user-attachments/assets/ed3b3f47-ae3c-4c92-bd54-a3d2c2ba53f3)
+
+![image](https://github.com/user-attachments/assets/a3b4e566-d98d-4eef-bd18-5aff13030e9c)
+
 
 ## Documentação :memo:
 
