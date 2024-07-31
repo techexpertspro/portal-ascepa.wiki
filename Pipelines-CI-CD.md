@@ -27,6 +27,10 @@ Implementação continua (CI - Continuous Deployment) é o processo de automaç�
 * Rastreamento e Monitoramento
 
 ## Como ele está configurado no projeto
+Na raiz do projeto, temos um diretório ".github", onde estão localizados arquivos ".yml" referentes ao CI/CD.
+- cy.yml: Setup do Github CI/CD, onde declaramos qual Sistema Operacional a nossa máquina terá, e quais passos nosso CI deve seguir para realizar o CD.
+- deploy.yml: Setup para deploy na [Vercel](https://vercel.com/)
+- sonarcloud-scan.yml: Setup para o [Sonar](https://sonarcloud.io/) onde temos Cobertura de código, code smells, vulnerabilidades, cobertura de código por testes unitários.
 
 ## Links e referências
 * [RedHat - O que é CI/CD?](https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd)
