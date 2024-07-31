@@ -23,19 +23,30 @@ O Cypress permite que você escreva todos os tipos de testes:
 
 O Cypress pode testar qualquer coisa que seja executada em um navegador.
 
-## :microscope::test_tube: Executando Testes e2e com Cypress
+## :microscope::test_tube: Executando Testes e2e
 
-Executando Testes e2e pela ferramenta CYPRESS com INTERFACE:
+Testes E2E verificam se o fluxo de uma aplicação está funcionando como esperado, do começo ao fim. Eles simulam interações do usuário com a aplicação e validam se todos os componentes estão funcionando corretamente juntos.
 
-#### Execução no console
+**Benefícios do Teste E2E com Cypress:**
+1. Simulação Realista: Os testes E2E com Cypress simulam como um usuário real interagiria com a aplicação, clicando em botões, preenchendo formulários e navegando entre páginas.
+1. Depuração Rápida: Cypress oferece ferramentas de depuração robustas, permitindo que os desenvolvedores inspecionem facilmente o estado da aplicação em qualquer ponto do teste.
+1. Automação Completa: Os testes podem ser completamente automatizados, sendo executados em ambientes de integração contínua para garantir que novas alterações no código não quebrem a funcionalidade existente.
+1. Feedback Imediato: Cypress proporciona feedback rápido durante o desenvolvimento, ajudando os desenvolvedores a identificar e corrigir problemas mais rapidamente.
+---
+
+### Executando Testes e2e pela ferramenta CYPRESS com INTERFACE:
+
+###### Comando para execução no console
 ```
 npx nx e2e e2e --watch
 ```
 
 ![image](https://github.com/FelipeDuarteLuna/painel-administrativo/assets/29357935/511bce50-bc07-4360-8a88-018c8ad07d26)
 
-Executando Testes e2e pela ferramenta CYPRESS localmente sem interface:
+---
+#### Executando Testes e2e pela ferramenta CYPRESS localmente sem interface:
 
+###### Comando para execução no console
 ```
 nx run e2e:e2e
 ```
