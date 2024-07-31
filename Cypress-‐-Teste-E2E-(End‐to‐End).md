@@ -1,4 +1,4 @@
-#  <img  align="center" alt="Cypress" src="https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e" />O que é Cypress ? Por que Cypress ?
+#  <img  align="center" alt="Cypress" src="https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e" /> O que é Cypress ? Por que Cypress ?
 Cypress é uma ferramenta de teste front-end de última geração criada para a web moderna. Abordamos os principais pontos problemáticos que desenvolvedores e engenheiros de QA enfrentam ao testar aplicativos modernos.
 
 Nós possibilitamos:
