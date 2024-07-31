@@ -11,7 +11,7 @@ Nós possibilitamos:
 O Cypress é mais frequentemente comparado ao Selenium; no entanto, o Cypress é fundamentalmente e arquitetonicamente diferente. O Cypress não é limitado pelas mesmas restrições do Selenium.
 
 Isso permite que você escreva testes mais rápidos , fáceis e confiáveis
-### :microscope: Quem usa Cypress 
+### Quem usa Cypress 
 Nossos usuários geralmente são desenvolvedores ou engenheiros de controle de qualidade que criam aplicativos web usando estruturas JavaScript modernas.
 
 O Cypress permite que você escreva todos os tipos de testes:
