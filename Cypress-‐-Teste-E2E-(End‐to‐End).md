@@ -1,4 +1,4 @@
-#  <img  align="center" alt="Cypress" src="https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e" /> O que é Cypress ? Por que Cypress ?
+#  <img  align="center" alt="Cypress" src="https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e" />1.  O que é Cypress ? Por que Cypress ?
 Cypress é uma ferramenta de teste front-end de última geração criada para a web moderna. Abordamos os principais pontos problemáticos que desenvolvedores e engenheiros de QA enfrentam ao testar aplicativos modernos.
 
 Nós possibilitamos:
@@ -11,7 +11,7 @@ Nós possibilitamos:
 O Cypress é mais frequentemente comparado ao Selenium; no entanto, o Cypress é fundamentalmente e arquitetonicamente diferente. O Cypress não é limitado pelas mesmas restrições do Selenium.
 
 Isso permite que você escreva testes mais rápidos , fáceis e confiáveis
-### Quem usa Cypress 
+### 1.1 Quem usa Cypress 
 Nossos usuários geralmente são desenvolvedores ou engenheiros de controle de qualidade que criam aplicativos web usando estruturas JavaScript modernas.
 
 O Cypress permite que você escreva todos os tipos de testes:
@@ -23,7 +23,7 @@ O Cypress permite que você escreva todos os tipos de testes:
 
 O Cypress pode testar qualquer coisa que seja executada em um navegador.
 
-## :microscope::test_tube: Executando Testes e2e
+## :microscope::test_tube: 2. Executando Testes e2e
 
 Testes E2E verificam se o fluxo de uma aplicação está funcionando como esperado, do começo ao fim. Eles simulam interações do usuário com a aplicação e validam se todos os componentes estão funcionando corretamente juntos.
 
@@ -34,7 +34,7 @@ Testes E2E verificam se o fluxo de uma aplicação está funcionando como espera
 1. Feedback Imediato: Cypress proporciona feedback rápido durante o desenvolvimento, ajudando os desenvolvedores a identificar e corrigir problemas mais rapidamente.
 ---
 
-### Executando Testes e2e pela ferramenta CYPRESS com INTERFACE:
+### 2.1 Executando Testes e2e pela ferramenta CYPRESS com INTERFACE:
 
 ###### Comando para execução no console
 ```
@@ -44,7 +44,7 @@ npx nx e2e e2e --watch
 ![image](https://github.com/FelipeDuarteLuna/painel-administrativo/assets/29357935/511bce50-bc07-4360-8a88-018c8ad07d26)
 
 ---
-#### Executando Testes e2e pela ferramenta CYPRESS localmente sem interface:
+#### 2.2 Executando Testes e2e pela ferramenta CYPRESS localmente sem interface:
 
 ###### Comando para execução no console
 ```
@@ -53,6 +53,6 @@ nx run e2e:e2e
 
 ![image](https://github.com/FelipeDuarteLuna/painel-administrativo/assets/29357935/504f4c70-4110-4e89-aa97-a22b4c44fc0e)
 
-## :memo: Documentação
+## :memo: 3. Documentação
 
 🔗 [Cypress docs: Guia de Referencia](https://docs.cypress.io/guides/overview/why-cypress)
