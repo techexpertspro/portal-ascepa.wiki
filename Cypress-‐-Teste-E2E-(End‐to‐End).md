@@ -23,7 +23,7 @@ O Cypress permite que você escreva todos os tipos de testes:
 
 O Cypress pode testar qualquer coisa que seja executada em um navegador.
 
-## :microscope::test_tube: 2. Executando Testes e2e
+## 2. Executando Testes e2e :microscope::test_tube:
 
 Testes E2E verificam se o fluxo de uma aplicação está funcionando como esperado, do começo ao fim. Eles simulam interações do usuário com a aplicação e validam se todos os componentes estão funcionando corretamente juntos.
 
