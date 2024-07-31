@@ -34,7 +34,7 @@ Testes E2E verificam se o fluxo de uma aplicação está funcionando como espera
 1. Feedback Imediato: Cypress proporciona feedback rápido durante o desenvolvimento, ajudando os desenvolvedores a identificar e corrigir problemas mais rapidamente.
 ---
 
-### Executando Testes e2e pela ferramenta CYPRESS com INTERFACE:
+### Executando Testes E2E da nossa app com um browser:
 
 ###### Comando para execução no console
 ```
@@ -44,7 +44,7 @@ npx nx e2e e2e --watch
 ![image](https://github.com/FelipeDuarteLuna/painel-administrativo/assets/29357935/511bce50-bc07-4360-8a88-018c8ad07d26)
 
 ---
-### Executando Testes e2e pela ferramenta CYPRESS localmente sem interface:
+### Executando Testes E2E da nossa app localmente sem interface:
 
 **Natureza do Teste:**
 1. Teste de Ponta a Ponta (E2E):
