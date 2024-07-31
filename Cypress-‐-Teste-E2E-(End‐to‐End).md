@@ -11,7 +11,7 @@ Nós possibilitamos:
 O Cypress é mais frequentemente comparado ao Selenium; no entanto, o Cypress é fundamentalmente e arquitetonicamente diferente. O Cypress não é limitado pelas mesmas restrições do Selenium.
 
 Isso permite que você escreva testes mais rápidos , fáceis e confiáveis
-### 1.1 Quem usa Cypress 
+#### Quem usa Cypress 
 Nossos usuários geralmente são desenvolvedores ou engenheiros de controle de qualidade que criam aplicativos web usando estruturas JavaScript modernas.
 
 O Cypress permite que você escreva todos os tipos de testes:
@@ -23,7 +23,7 @@ O Cypress permite que você escreva todos os tipos de testes:
 
 O Cypress pode testar qualquer coisa que seja executada em um navegador.
 
-## 2. Executando Testes e2e :microscope::test_tube:
+## Executando Testes e2e :microscope::test_tube:
 
 Testes E2E verificam se o fluxo de uma aplicação está funcionando como esperado, do começo ao fim. Eles simulam interações do usuário com a aplicação e validam se todos os componentes estão funcionando corretamente juntos.
 
