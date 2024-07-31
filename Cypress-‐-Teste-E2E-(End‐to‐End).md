@@ -53,6 +53,6 @@ nx run e2e:e2e
 
 ![image](https://github.com/FelipeDuarteLuna/painel-administrativo/assets/29357935/504f4c70-4110-4e89-aa97-a22b4c44fc0e)
 
-## :memo: 3. Documentação
+## 3. Documentação :memo:
 
 🔗 [Cypress docs: Guia de Referencia](https://docs.cypress.io/guides/overview/why-cypress)
