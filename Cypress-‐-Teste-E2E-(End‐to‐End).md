@@ -35,6 +35,15 @@ Testes E2E verificam se o fluxo de uma aplicação está funcionando como espera
 ---
 
 ### Executando Testes E2E da nossa app com um browser:
+**Natureza do Teste:**
+1. Teste de Ponta a Ponta (E2E):
+
+* Simulação Real: Embora não mostre a interface diretamente no código, o Cypress está automatizando uma interação real de usuário, visitando uma URL e verificando o conteúdo do site.
+* Integração: Testa a aplicação como um todo, verificando se a interface do usuário, o servidor, e o banco de dados (se houver) estão funcionando corretamente juntos.
+
+2. Por que não há Interface no Código?:
+
+O Cypress usa uma API de comandos (cy.visit(), cy.get(), etc.) para interagir com a interface web de forma automatizada. A interface é visualizada no navegador quando o teste é executado, mas não é visível diretamente no código.
 
 ###### Comando para execução no console
 ```
@@ -46,15 +55,6 @@ npx nx e2e e2e --watch
 ---
 ### Executando Testes E2E da nossa app localmente sem interface:
 
-**Natureza do Teste:**
-1. Teste de Ponta a Ponta (E2E):
-
-* Simulação Real: Embora não mostre a interface diretamente no código, o Cypress está automatizando uma interação real de usuário, visitando uma URL e verificando o conteúdo do site.
-* Integração: Testa a aplicação como um todo, verificando se a interface do usuário, o servidor, e o banco de dados (se houver) estão funcionando corretamente juntos.
-
-2. Por que não há Interface no Código?:
-
-O Cypress usa uma API de comandos (cy.visit(), cy.get(), etc.) para interagir com a interface web de forma automatizada. A interface é visualizada no navegador quando o teste é executado, mas não é visível diretamente no código.
 
 ###### Comando para execução no console
 ```
