@@ -1,7 +1,3 @@
-# Utilizando o BreakpointService no Componente Angular
-
-Este guia mostra como injetar e utilizar o `BreakpointService` no seu componente Angular para adaptar o layout da aplicação com base na orientação e/ou no tamanho da tela.
-
 ## Exemplo de Implementação
 
 No exemplo abaixo, o `BreakpointService` é injetado e utilizado em um componente standalone chamado `HomeComponent`:
