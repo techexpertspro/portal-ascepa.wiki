@@ -25,3 +25,56 @@ import { BreakpointService } from '@portal-ascepa/shared-ui';
 export class HomeComponent {
   protected readonly breakpointObserver = inject(BreakpointService);
 }
+
+## Exemplo de teste unitário
+
+```typescript
+import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { BreakpointService } from '@portal-ascepa/shared-ui';
+import { HomeComponent } from './home.component';
+
+describe('HomeComponent', () => {
+  let component: HomeComponent;
+  let fixture: ComponentFixture<HomeComponent>;
+  let BreakpointServiceSpy: BreakpointService;
+
+  beforeEach(async () => {
+    await TestBed.configureTestingModule({
+      imports: [HomeComponent],
+      providers: [
+        {
+          provide: BreakpointService,
+          useValue: {
+            isPortrait: () => true,
+            isLandscape: () => true,
+            isIphone: () => true,
+          },
+        },
+      ],
+    }).compileComponents();
+    BreakpointServiceSpy = TestBed.inject(BreakpointService);
+    fixture = TestBed.createComponent(HomeComponent);
+    component = fixture.componentInstance;
+    fixture.detectChanges();
+  });
+
+  it('should create', () => {
+    expect(component).toBeTruthy();
+  });
+
+  it('should display correct orientation and device information', () => {
+    jest.spyOn(BreakpointServiceSpy, 'isPortrait').mockReturnValue(true);
+    jest.spyOn(BreakpointServiceSpy, 'isLandscape').mockReturnValue(false);
+    jest.spyOn(BreakpointServiceSpy, 'isIphone').mockReturnValue(true);
+
+    fixture.detectChanges();
+
+    const titles = Array.from(
+      fixture.nativeElement.querySelectorAll('h1'),
+    ) as Array<HTMLHeadingElement>;
+
+    expect(titles[0].textContent).toContain('Orientação Retrato: true');
+    expect(titles[1].textContent).toContain('Orientação Paisagem: false');
+    expect(titles[2].textContent).toContain('Viewport iPhone: true');
+  });
+});
