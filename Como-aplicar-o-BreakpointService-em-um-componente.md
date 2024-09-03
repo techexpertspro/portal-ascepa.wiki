@@ -25,6 +25,7 @@ import { BreakpointService } from '@portal-ascepa/shared-ui';
 export class HomeComponent {
   protected readonly breakpointObserver = inject(BreakpointService);
 }
+```
 
 ## Exemplo de teste unitário
 
@@ -78,3 +79,4 @@ describe('HomeComponent', () => {
     expect(titles[2].textContent).toContain('Viewport iPhone: true');
   });
 });
+```
