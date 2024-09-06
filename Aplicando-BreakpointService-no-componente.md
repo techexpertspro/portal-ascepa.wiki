@@ -1,3 +1,22 @@
+## Media Queries Disponíveis
+
+O `BreakpointService` utiliza as seguintes media queries baseadas no `@angular/cdk/layout`:
+
+- **XSmall**: `(max-width: 599px)` - Para dispositivos muito pequenos, como telefones.
+- **Small**: `(min-width: 600px) and (max-width: 959px)` - Para dispositivos pequenos, como telefones e tablets pequenos.
+- **Medium**: `(min-width: 960px) and (max-width: 1279px)` - Para dispositivos médios, como tablets.
+- **Large**: `(min-width: 1280px) and (max-width: 1919px)` - Para dispositivos grandes, como monitores de computador.
+- **XLarge**: `(min-width: 1920px)` - Para monitores muito grandes.
+- **Handset**: `(max-width: 599px)` - Para telefones em geral.
+- **Tablet**: `(min-width: 600px) and (max-width: 839px)` - Para tablets.
+- **Web**: `(min-width: 840px)` - Para desktops e laptops.
+- **HandsetPortrait**: `(orientation: portrait) and (max-width: 599px)` - Telefones em orientação retrato.
+- **TabletPortrait**: `(orientation: portrait) and (min-width: 600px) and (max-width: 839px)` - Tablets em orientação retrato.
+- **WebPortrait**: `(orientation: portrait) and (min-width: 840px)` - Desktops e laptops em orientação retrato.
+- **HandsetLandscape**: `(orientation: landscape) and (max-width: 959px)` - Telefones em orientação paisagem.
+- **TabletLandscape**: `(orientation: landscape) and (min-width: 960px) and (max-width: 1279px)` - Tablets em orientação paisagem.
+- **WebLandscape**: `(orientation: landscape) and (min-width: 1280px)` - Desktops e laptops em orientação paisagem.
+
 ## Exemplo de Implementação
 
 No exemplo abaixo, o `BreakpointService` é injetado e utilizado em um componente standalone chamado `HomeComponent`:
