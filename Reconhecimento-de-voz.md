@@ -1,5 +1,3 @@
-# Reconhecimento de Voz
-
 ## Introdução
 
 Esta feature é exclusiva para uso no navegador Google Chrome. Assim que abrir o portal, você precisará permitir o uso do microfone.
